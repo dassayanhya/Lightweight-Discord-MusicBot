@@ -1,0 +1,24 @@
+{
+  "token": "YOUR_BOT_TOKEN",
+  "clientId": "YOUR_CLIENT_ID",
+  "ytDlpPath": "yt-dlp",
+  "cookiesPath": "",
+  "ytDlpArgs": [],
+  "maxHistorySize": 25,
+  "preferSoundCloud": true,
+  "debug": false,
+  "emojis": {
+    "nowPlaying": "<:now_playing:000000000000000000>",
+    "prev": "<:prev:000000000000000000>",
+    "play": "<:play:000000000000000000>",
+    "pause": "<:pause:000000000000000000>",
+    "skip": "<:skip:000000000000000000>",
+    "stop": "<:stop:000000000000000000>",
+    "autoplay": "<:autoplay:000000000000000000>",
+    "shuffle": "<:shuffle:000000000000000000>",
+    "filter": "<:filter:000000000000000000>",
+    "fav": "<:fav:000000000000000000>",
+    "check": "<:check:000000000000000000>",
+    "alert": "<:alert:000000000000000000>"
+  }
+}

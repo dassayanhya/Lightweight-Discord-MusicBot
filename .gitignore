@@ -1,0 +1,8 @@
+node_modules/
+config.json
+cookies.txt
+youtube.com_cookies.txt
+bin/
+data/*.json
+data/*.tmp
+.env
