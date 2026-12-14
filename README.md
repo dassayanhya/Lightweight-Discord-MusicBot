@@ -1,4 +1,4 @@
-# Chaotic Music Bot
+# Lightweight-Discord-MusicBot
 
 Lightweight, low-RAM Discord music bot powered by `discord.js` v14, `@discordjs/voice` (DAVE E2EE), `ffmpeg-static`, `opusscript`, `youtube-sr`, `spotify-url-info`, and `yt-dlp`. No external API keys or Lavalink server required.
 
